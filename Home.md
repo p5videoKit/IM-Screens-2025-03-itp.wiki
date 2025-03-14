@@ -15,3 +15,4 @@ Welcome to the IM-Screens-2025-03-itp wiki!
 - Maelyn -- [Testing](https://editor.p5js.org/Maelyn/sketches/aHmLOV_uZ)
 - Luna -- [Class Test](https://editor.p5js.org/Zichen_Feng/sketches/Ov7GsGhYF)
 - Shane -- [Test](https://editor.p5js.org/Xueyu333/sketches/_dcc8jR01)
+- Omi -- [Test] ([ims01-omi](https://editor.p5js.org/omi99/sketches/ou7d_FZKZ))
