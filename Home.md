@@ -10,10 +10,11 @@ Welcome to the IM-Screens-2025-03-itp wiki!
 - Your NickName -- [Title of homework](Link to your homework sketch named ims01-nickname)
 - Fabri -- [Test](https://github.com/FabriGu/Ims-2025-fg.git)
 - Prisha -- [Worley Noise - Adapted by Prisha](https://github.com/prishajain-23/ims-2025-prisha/tree/main/Worley_Noise_Prisha)
-- Ting -- [Test](https://editor.p5js.org/codingtrain/sketches/tYXtzNSl)
+- Ting -- https://editor.p5js.org/codingtrain/sketches/tYXtzNSl
 - Lisa -- [week1-homework](https://editor.p5js.org/Lisa-HuangZijin/sketches/kYZi1FW_M)
 - Maelyn -- [Testing](https://editor.p5js.org/Maelyn/sketches/aHmLOV_uZ)
 - Luna -- [Class Test](https://editor.p5js.org/Zichen_Feng/sketches/Ov7GsGhYF)
 - Shane -- [Test](https://editor.p5js.org/Xueyu333/sketches/_dcc8jR01)
 - Taigen -- [Noise tend](https://editor.p5js.org/Taigen2457/sketches/fwHHlbxCl)
 - Omi -- [Test] ([ims01-omi](https://editor.p5js.org/omi99/sketches/ou7d_FZKZ))
+- Paul -- [testesteestestest](https://p5js.org/examples/repetition-kaleidoscope/)
