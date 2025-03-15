@@ -21,4 +21,4 @@ Welcome to the IM-Screens-2025-03-itp wiki!
 - Olivia -- [ims01-olivia](https://github.com/olivia-em/ims-2025-olivia/tree/main/ims-ex1)
 - Vedang -- [Test](https://editor.p5js.org/codingtrain/sketches/QsiCWVczZ)
 
-## [Use Markdown formating](https://docs.github.com/en/get-started/writing-on-github/getting-started-with-writing-and-formatting-on-github/basic-writing-and-formatting-syntax#links)
+## [Use Markdown formatting](https://docs.github.com/en/get-started/writing-on-github/getting-started-with-writing-and-formatting-on-github/basic-writing-and-formatting-syntax#links)
