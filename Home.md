@@ -9,7 +9,7 @@ Welcome to the IM-Screens-2025-03-itp wiki!
 
 - Your NickName -- [Title of homework](Link to your homework sketch named ims01-nickname)
 - Fabri -- [Test](https://github.com/FabriGu/Ims-2025-fg.git)
-- Prisha -- [Worley Noise - Adapted by Prisha](https://github.com/prishajain-23/ims-2025-prisha/tree/main/Worley_Noise_Prisha)
+- Prisha -- [Adding Colors to Random Walk with Alpha by Dan Shiffman](https://github.com/prishajain-23/ims-2025-prisha/tree/main/IMS%20-%20Week1Assignment)
 - Ting -- [Test](https://editor.p5js.org/codingtrain/sketches/tYXtzNSl)
 - Lisa -- [Test](https://editor.p5js.org/Lisa-HuangZijin/sketches/kYZi1FW_M)
 - Maelyn -- [Testing](https://editor.p5js.org/Maelyn/sketches/aHmLOV_uZ)
