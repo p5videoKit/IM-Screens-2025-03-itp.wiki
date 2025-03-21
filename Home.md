@@ -14,7 +14,7 @@ Welcome to the IM-Screens-2025-03-itp wiki!
 - Lisa -- [Test](https://editor.p5js.org/Lisa-HuangZijin/sketches/kYZi1FW_M)
 - Maelyn -- [Testing](https://editor.p5js.org/Maelyn/sketches/aHmLOV_uZ)
 - Luna -- [Class Test](https://editor.p5js.org/Zichen_Feng/sketches/Ov7GsGhYF)
-- Shane -- [Test](https://editor.p5js.org/Xueyu333/sketches/_dcc8jR01)
+- Shane -- [ims01-shane](https://editor.p5js.org/Xueyu333/sketches/h5lkCnu3T)
 - Taigen -- [Noise tend](https://editor.p5js.org/Taigen2457/sketches/fwHHlbxCl)
 - Omi -- [Copy Function for Pixel Manipulation](https://editor.p5js.org/omi99/sketches/dkNqmOWwE)
 - Paul -- [testesteestestest](https://p5js.org/examples/repetition-kaleidoscope/)
