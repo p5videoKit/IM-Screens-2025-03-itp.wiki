@@ -32,7 +32,7 @@ Welcome to the IM-Screens-2025-03-itp wiki!
 - Prisha -- [Adding Colors to Random Walk with Alpha by Dan Shiffman](https://editor.p5js.org/pj852/sketches/Wem0w9PdVK)
 - Ting -- [ims01-Stars in the bottle](https://editor.p5js.org/Tinggg/sketches/2nQTzIPHN)
 - Lisa -- [ims01-box in waves](https://editor.p5js.org/Lisa-HuangZijin/sketches/JcZ-56sT5)
-- Maelyn -- [Maelyn AS1 - Particle Lights](https://github.com/Maelynnnn/ims-2025-Maelyn/tree/main/particle%20light)
+- Maelyn -- [Maelyn AS1 - Particle Lights](https://editor.p5js.org/Maelyn/sketches/M5qDpdiGr)
 - Luna -- [Weighted Voronoi Image Stippling](https://editor.p5js.org/Zichen_Feng/sketches/y344plVBB)
 - Shane -- [ims01-shane](https://editor.p5js.org/Xueyu333/sketches/h5lkCnu3T)
 - Taigen -- [Noise tend](https://editor.p5js.org/Taigen2457/sketches/fwHHlbxCl)
