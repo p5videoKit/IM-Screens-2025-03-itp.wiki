@@ -30,7 +30,7 @@ Welcome to the IM-Screens-2025-03-itp wiki!
 - Your NickName -- [Title of homework](Link to your homework sketch named ims01-nickname)
 - Fabri -- [ims01-Fabri](https://github.com/FabriGu/Ims-2025-fg/tree/main/ims01-Fabri)
 - Prisha -- [Adding Colors to Random Walk with Alpha by Dan Shiffman](https://editor.p5js.org/pj852/sketches/Wem0w9PdVK)
-- Ting -- [ims01-Stars in the bottle](https://github.com/tinggg-yyy/ims-2025-Ting/tree/main/Week01)
+- Ting -- [ims01-Stars in the bottle](https://editor.p5js.org/Tinggg/sketches/2nQTzIPHN)
 - Lisa -- [ims01-box in waves](https://editor.p5js.org/Lisa-HuangZijin/sketches/JcZ-56sT5)
 - Maelyn -- [Maelyn AS1 - Particle Lights](https://github.com/Maelynnnn/ims-2025-Maelyn/tree/main/particle%20light)
 - Luna -- [Weighted Voronoi Image Stippling](https://editor.p5js.org/Zichen_Feng/sketches/y344plVBB)
