@@ -13,7 +13,7 @@ Welcome to the IM-Screens-2025-03-itp wiki!
 - Ting -- [Test](https://editor.p5js.org/codingtrain/sketches/tYXtzNSl)
 - Lisa -- [Test](https://editor.p5js.org/Lisa-HuangZijin/sketches/kYZi1FW_M)
 - Maelyn -- [Maelyn AS1 - Particle Lights](https://github.com/Maelynnnn/ims-2025-Maelyn/tree/main/particle%20light)
-- Luna -- [Class Test](https://editor.p5js.org/Zichen_Feng/sketches/Ov7GsGhYF)
+- Luna -- [Weighted Voronoi Image Stippling](https://github.com/LunaFeng922/ims-2025-Luna/tree/main/ims-W1-luna)
 - Shane -- [ims01-shane](https://editor.p5js.org/Xueyu333/sketches/h5lkCnu3T)
 - Taigen -- [Noise tend](https://editor.p5js.org/Taigen2457/sketches/fwHHlbxCl)
 - Omi -- [Copy Function for Pixel Manipulation](https://editor.p5js.org/omi99/sketches/dkNqmOWwE)
