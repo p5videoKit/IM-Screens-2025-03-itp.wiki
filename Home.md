@@ -38,7 +38,7 @@ Welcome to the IM-Screens-2025-03-itp wiki!
 - Taigen -- [Noise tend](https://editor.p5js.org/Taigen2457/sketches/fwHHlbxCl)
 - Omi -- [Copy Function for Pixel Manipulation](https://editor.p5js.org/omi99/sketches/dkNqmOWwE)
 - Paul -- [ims01-blackout](https://github.com/paul-hanna/-ims-2025-paul)
-- Olivia -- [ims01-olivia](https://github.com/olivia-em/ims-2025-olivia/tree/main/ims01-olivia)
+- Olivia -- [ims01-olivia](https://editor.p5js.org/oliviaemlee/sketches/CDwTbFgAL)
 - Vedang -- [Test](https://editor.p5js.org/p5/sketches/3D:_shader_using_webcam)
 
 ## [Use Markdown formatting](https://docs.github.com/en/get-started/writing-on-github/getting-started-with-writing-and-formatting-on-github/basic-writing-and-formatting-syntax#links)
