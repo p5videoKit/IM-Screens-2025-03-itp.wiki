@@ -12,7 +12,7 @@ Welcome to the IM-Screens-2025-03-itp wiki!
 - Prisha -- [Adding Colors to Random Walk with Alpha by Dan Shiffman](https://github.com/prishajain-23/ims-2025-prisha/tree/main/IMS%20-%20Week1Assignment)
 - Ting -- [Test](https://editor.p5js.org/codingtrain/sketches/tYXtzNSl)
 - Lisa -- [Test](https://editor.p5js.org/Lisa-HuangZijin/sketches/kYZi1FW_M)
-- Maelyn -- [Testing](https://editor.p5js.org/Maelyn/sketches/aHmLOV_uZ)
+- Maelyn -- [Maelyn AS1 - Particle Lights](https://github.com/Maelynnnn/ims-2025-Maelyn/tree/main/particle%20light)
 - Luna -- [Class Test](https://editor.p5js.org/Zichen_Feng/sketches/Ov7GsGhYF)
 - Shane -- [ims01-shane](https://editor.p5js.org/Xueyu333/sketches/h5lkCnu3T)
 - Taigen -- [Noise tend](https://editor.p5js.org/Taigen2457/sketches/fwHHlbxCl)
