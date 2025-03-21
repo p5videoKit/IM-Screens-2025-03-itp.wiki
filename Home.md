@@ -17,7 +17,7 @@ Welcome to the IM-Screens-2025-03-itp wiki!
 - Shane -- [ims01-shane](https://editor.p5js.org/Xueyu333/sketches/h5lkCnu3T)
 - Taigen -- [Noise tend](https://editor.p5js.org/Taigen2457/sketches/fwHHlbxCl)
 - Omi -- [Copy Function for Pixel Manipulation](https://editor.p5js.org/omi99/sketches/dkNqmOWwE)
-- Paul -- [testesteestestest](https://p5js.org/examples/repetition-kaleidoscope/)
+- Paul -- [ims01-blackout](https://github.com/paul-hanna/-ims-2025-paul)
 - Olivia -- [ims01-olivia](https://github.com/olivia-em/ims-2025-olivia/tree/main/ims01-olivia)
 - Vedang -- [Test](https://editor.p5js.org/codingtrain/sketches/QsiCWVczZ)
 
