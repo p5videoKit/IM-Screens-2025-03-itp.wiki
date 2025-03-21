@@ -11,7 +11,7 @@ Welcome to the IM-Screens-2025-03-itp wiki!
 - Fabri -- [Highlighter Shader Effect](https://github.com/FabriGu/Ims-2025-fg/tree/main/ims01-Fabri)
 - Prisha -- [Adding Colors to Random Walk with Alpha by Dan Shiffman](https://github.com/prishajain-23/ims-2025-prisha/tree/main/IMS%20-%20Week1Assignment)
 - Ting -- [ims01-Stars in the bottle](https://github.com/tinggg-yyy/ims-2025-Ting/tree/main/Week01)
-- Lisa -- [Test](https://editor.p5js.org/Lisa-HuangZijin/sketches/kYZi1FW_M)
+- Lisa -- [ims01-box in waves](https://editor.p5js.org/Lisa-HuangZijin/sketches/JcZ-56sT5)
 - Maelyn -- [Maelyn AS1 - Particle Lights](https://github.com/Maelynnnn/ims-2025-Maelyn/tree/main/particle%20light)
 - Luna -- [Weighted Voronoi Image Stippling](https://github.com/LunaFeng922/ims-2025-Luna/tree/main/ims-W1-luna)
 - Shane -- [ims01-shane](https://editor.p5js.org/Xueyu333/sketches/h5lkCnu3T)
