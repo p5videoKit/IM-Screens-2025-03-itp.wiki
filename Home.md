@@ -28,7 +28,7 @@ Welcome to the IM-Screens-2025-03-itp wiki!
 **Week 01 Homework Links**
 
 - Your NickName -- [Title of homework](Link to your homework sketch named ims01-nickname)
-- Fabri -- [ims01-Fabri](https://github.com/FabriGu/Ims-2025-fg/tree/main/ims01-Fabri)
+- Fabri -- [ims01-Fabri](https://editor.p5js.org/FabriGu/full/KXXLxkNmd)
 - Prisha -- [Adding Colors to Random Walk with Alpha by Dan Shiffman](https://editor.p5js.org/pj852/sketches/Wem0w9PdVK)
 - Ting -- [ims01-Stars in the bottle](https://editor.p5js.org/Tinggg/sketches/2nQTzIPHN)
 - Lisa -- [ims01-box in waves](https://editor.p5js.org/Lisa-HuangZijin/sketches/JcZ-56sT5)
