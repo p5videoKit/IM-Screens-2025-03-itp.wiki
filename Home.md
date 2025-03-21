@@ -19,6 +19,7 @@ Welcome to the IM-Screens-2025-03-itp wiki!
 - Paul -- [Title of homework](Link to sketch ims02-nickname)
 - Olivia -- [Title of homework](Link to sketch ims02-nickname)
 - Vedang -- [Title of homework](Link to sketch ims02-nickname)
+- Kalinda -- [Title of homework](Link to sketch ims02-nickname)
 
 ## Week 01 Homework
 
@@ -40,5 +41,6 @@ Welcome to the IM-Screens-2025-03-itp wiki!
 - Paul -- [ims01-blackout](https://github.com/paul-hanna/-ims-2025-paul)
 - Olivia -- [ims01-olivia](https://editor.p5js.org/oliviaemlee/sketches/CDwTbFgAL)
 - Vedang -- [Test](https://editor.p5js.org/vl1201/sketches/WFTx82wmE)
+- Kalinda -- [ims-2025-kp](https://editor.p5js.org/glitchcowboi/sketches/3RZq1XgYL)
 
 ## [Use Markdown formatting](https://docs.github.com/en/get-started/writing-on-github/getting-started-with-writing-and-formatting-on-github/basic-writing-and-formatting-syntax#links)
