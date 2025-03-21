@@ -1,5 +1,25 @@
 Welcome to the IM-Screens-2025-03-itp wiki!
 
+## Week 02 Homework
+
+- [details](https://github.com/p5videoKit/IM-Screens-2025-03-itp/blob/main/weeks/02_code.md#homework-week01)
+
+**Week 02 Homework Links**
+
+- Your NickName -- [Title of homework](Link to sketch ims02-nickname)
+- Fabri -- [Title of homework](Link to sketch ims02-nickname)
+- Prisha -- [Title of homework](Link to sketch ims02-nickname)
+- Ting -- [Title of homework](Link to sketch ims02-nickname)
+- Lisa -- [Title of homework](Link to sketch ims02-nickname)
+- Maelyn -- [Title of homework](Link to sketch ims02-nickname)
+- Luna -- [Title of homework](Link to sketch ims02-nickname)
+- Shane -- [Title of homework](Link to sketch ims02-nickname)
+- Taigen -- [Title of homework](Link to sketch ims02-nickname)
+- Omi -- [Title of homework](Link to sketch ims02-nickname)
+- Paul -- [Title of homework](Link to sketch ims02-nickname)
+- Olivia -- [Title of homework](Link to sketch ims02-nickname)
+- Vedang -- [Title of homework](Link to sketch ims02-nickname)
+
 ## Week 01 Homework
 
 - find a p5js sketch that tickles your fancy
