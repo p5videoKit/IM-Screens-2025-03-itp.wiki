@@ -4,6 +4,8 @@ Welcome to the IM-Screens-2025-03-itp wiki!
 
 - [details](https://github.com/p5videoKit/IM-Screens-2025-03-itp/blob/main/weeks/03_time.md#homework-week03)
 
+**Week 03 Homework Links**
+
 - Your NickName -- [Title of homework](Link to sketch ims03-nickname)
 - Fabri -- [Title of homework](Link to sketch ims03-nickname)
 - Prisha -- [Title of homework](Link to sketch ims03-nickname)
