@@ -1,1 +1,1 @@
-Lisa's page
+[Lisa's class repo](https://github.com/Lisa-HuangZijin/ims-2025-Lisa)
