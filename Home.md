@@ -26,7 +26,7 @@ Welcome to the IM-Screens-2025-03-itp wiki!
 **Week 02 Homework Links**
 
 - Your NickName -- [Title of homework](Link to sketch ims02-nickname)
-- Fabri -- [ims02-fabri](https://editor.p5js.org/FabriGu/full/MJOQaofdp)
+- Fabri -- [ims02-fabri](https://editor.p5js.org/FabriGu/sketches/MJOQaofdp)
 - Prisha -- [ims02-prisha](https://editor.p5js.org/pj852/sketches/7AK7ytvG9)
 - Ting -- [ims02-ting](https://editor.p5js.org/Tinggg/sketches/jxM3nS9dl)
 - Lisa -- [ims02-lisa](https://editor.p5js.org/Lisa-HuangZijin/sketches/J3SNMDiYw)
