@@ -1,1 +1,0 @@
-[Omi's Repo](https://github.com/omibahuguna/ims-2025-omi)
