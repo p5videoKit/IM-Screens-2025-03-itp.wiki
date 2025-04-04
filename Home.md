@@ -29,7 +29,7 @@ Welcome to the IM-Screens-2025-03-itp wiki!
 - Fabri -- [Title of homework](Link to sketch ims02-nickname)
 - Prisha -- [ims02-prisha](https://editor.p5js.org/pj852/sketches/7AK7ytvG9)
 - Ting -- [Title of homework](Link to sketch ims02-nickname)
-- Lisa -- [Title of homework](https://editor.p5js.org/Lisa-HuangZijin/sketches/J3SNMDiYw)
+- Lisa -- [ims02-lisa](https://editor.p5js.org/Lisa-HuangZijin/sketches/J3SNMDiYw)
 - Maelyn -- [Title of homework](Link to sketch ims02-nickname)
 - Luna -- [ims02-luna](https://editor.p5js.org/Zichen_Feng/sketches/L00tE35iC)
 - Shane -- [ims02-shane](https://editor.p5js.org/Xueyu333/sketches/56koQQZER)
