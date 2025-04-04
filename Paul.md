@@ -1,1 +1,1 @@
-[paul's repo] (https://github.com/paul-hanna/-ims-2025-paul)
+[paul's repo](https://github.com/paul-hanna/-ims-2025-paul)
