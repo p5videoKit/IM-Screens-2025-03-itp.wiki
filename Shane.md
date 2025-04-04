@@ -1,1 +1,1 @@
-# My page
+[Shane's Class Repo](https://xueyu333.github.io/ims-2025-shane/)
