@@ -12,7 +12,7 @@ Welcome to the IM-Screens-2025-03-itp wiki!
 - Ting -- [Title of homework](Link to sketch ims02-nickname)
 - Lisa -- [Title of homework](Link to sketch ims02-nickname)
 - Maelyn -- [Title of homework](Link to sketch ims02-nickname)
-- Luna -- [Title of homework](Link to sketch ims02-nickname)
+- Luna -- [ims02-luna](https://editor.p5js.org/Zichen_Feng/sketches/L00tE35iC)
 - Shane -- [ims02-shane](https://editor.p5js.org/Xueyu333/sketches/56koQQZER)
 - Taigen -- [Title of homework](Link to sketch ims02-nickname)
 - Omi -- [ims02-omi](https://editor.p5js.org/omi99/sketches/8hTgy4Iu2)
