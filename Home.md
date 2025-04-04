@@ -40,7 +40,7 @@ Welcome to the IM-Screens-2025-03-itp wiki!
 - Paul -- [ims02-paul](https://editor.p5js.org/paul-paul/sketches/6KWvgOZ07)
 - Olivia -- [ims02-olivia](https://editor.p5js.org/oliviaemlee/sketches/DFjH5EV8I)
 - Vedang -- [Title of homework](Link to sketch ims02-nickname)
-- Kalinda -- [Title of homework](Link to sketch ims02-nickname)
+- Kalinda -- [[ims-2025-kp](https://glitchcowboi.github.io/ims-2025-kp/spring_break_01%20copy/)
 
 ## Week 01 Homework
 
