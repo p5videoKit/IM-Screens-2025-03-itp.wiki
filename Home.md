@@ -20,6 +20,8 @@ Welcome to the IM-Screens-2025-03-itp wiki!
 - Olivia -- [Title of homework](Link to sketch ims03-nickname)
 - Vedang -- [Title of homework](Link to sketch ims03-nickname)
 - Kalinda -- [Title of homework](Link to sketch ims03-nickname)
+- Arya -- [Title of homework](Link to sketch ims03-nickname)
+- Meiyi -- [Title of homework](Link to sketch ims03-nickname)
 
 ## Week 02 Homework
 
