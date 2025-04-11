@@ -17,7 +17,7 @@ Welcome to the IM-Screens-2025-03-itp wiki!
 - Taigen -- [ims03-Taigen](https://editor.p5js.org/Taigen2457/sketches/I8e9MuZ5Q)
 - Omi -- [ims03-omi](https://editor.p5js.org/omi99/sketches/ohwy2A1tC)
 - Paul -- [ims03-paul](https://editor.p5js.org/paul-paul/sketches/6KWvgOZ07)
-- Olivia -- [ims03-olivia](https://olivia-em.github.io/GirlTime/)
+- Olivia -- [ims03-olivia](https://editor.p5js.org/oliviaemlee/sketches/K1NWg49SL)
 - Vedang -- [Title of homework](Link to sketch ims03-nickname)
 - Kalinda -- [ims-2025-kp](https://editor.p5js.org/glitchcowboi/sketches/Yu1xZCVv7)
 - Arya -- [Title of homework](Link to sketch ims03-nickname)
