@@ -11,7 +11,7 @@ Welcome to the IM-Screens-2025-03-itp wiki!
 - Prisha -- [ims03-prisha](https://editor.p5js.org/pj852/sketches/GICHOb36j)
 - Ting -- [Title of homework](Link to sketch ims03-nickname)
 - Lisa -- [ims03-lisa](https://www.notion.so/ims03-url-for-sketch-1d244b9cec2880ae8e57d594de0eebbe)
-- Maelyn -- [Title of homework](Link to sketch ims03-nickname)
+- Maelyn -- [ims03-Maelyn](https://editor.p5js.org/Maelyn/sketches/Rz8EdTg1t)
 - Luna -- [ims03-luna](https://editor.p5js.org/Zichen_Feng/sketches/9NYdX76Ga)
 - Shane -- [ims03-shane](https://editor.p5js.org/Xueyu333/sketches/myjyAJ-Fb)
 - Taigen -- [ims03-Taigen](https://editor.p5js.org/Taigen2457/sketches/I8e9MuZ5Q)
