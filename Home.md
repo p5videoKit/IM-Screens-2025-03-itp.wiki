@@ -15,7 +15,7 @@ Welcome to the IM-Screens-2025-03-itp wiki!
 - Luna -- [Title of homework](Link to sketch ims03-nickname)
 - Shane -- [Title of homework](Link to sketch ims03-nickname)
 - Taigen -- [Title of homework](Link to sketch ims03-nickname)
-- Omi -- [Title of homework](Link to sketch ims03-nickname)
+- Omi -- [ims03-omi](https://editor.p5js.org/omi99/sketches/ohwy2A1tC)
 - Paul -- [Title of homework](Link to sketch ims03-nickname)
 - Olivia -- [Title of homework](Link to sketch ims03-nickname)
 - Vedang -- [Title of homework](Link to sketch ims03-nickname)
