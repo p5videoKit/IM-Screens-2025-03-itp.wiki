@@ -7,7 +7,7 @@ Welcome to the IM-Screens-2025-03-itp wiki!
 **Week 03 Homework Links**
 
 - Your NickName -- [Title of homework](Link to sketch ims03-nickname)
-- Fabri -- [Title of homework](Link to sketch ims03-nickname)
+- Fabri -- [ims03-fabri](https://editor.p5js.org/FabriGu/full/5y2x84BeB)
 - Prisha -- [Title of homework](Link to sketch ims03-nickname)
 - Ting -- [Title of homework](Link to sketch ims03-nickname)
 - Lisa -- [Title of homework](Link to sketch ims03-nickname)
