@@ -19,7 +19,7 @@ Welcome to the IM-Screens-2025-03-itp wiki!
 - Paul -- [ims03-paul](https://editor.p5js.org/paul-paul/sketches/6KWvgOZ07)
 - Olivia -- [ims03-olivia](https://olivia-em.github.io/GirlTime/)
 - Vedang -- [Title of homework](Link to sketch ims03-nickname)
-- Kalinda -- [ims03-kp](https://editor.p5js.org/glitchcowboi/sketches/Yu1xZCVv7)
+- Kalinda -- [ims-2025-kp](https://editor.p5js.org/glitchcowboi/sketches/Yu1xZCVv7)
 - Arya -- [Title of homework](Link to sketch ims03-nickname)
 - Meiyi -- [Title of homework](Link to sketch ims03-nickname)
 
