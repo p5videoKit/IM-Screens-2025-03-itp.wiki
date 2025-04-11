@@ -10,7 +10,7 @@ Welcome to the IM-Screens-2025-03-itp wiki!
 - Fabri -- [ims03-fabri](https://editor.p5js.org/FabriGu/full/5y2x84BeB)
 - Prisha -- [Title of homework](Link to sketch ims03-nickname)
 - Ting -- [Title of homework](Link to sketch ims03-nickname)
-- Lisa -- [Title of homework](Link to sketch ims03-nickname)
+- Lisa -- [ims03-lisa](https://www.notion.so/ims03-url-for-sketch-1d244b9cec2880ae8e57d594de0eebbe)
 - Maelyn -- [Title of homework](Link to sketch ims03-nickname)
 - Luna -- [ims03-luna](https://editor.p5js.org/Zichen_Feng/sketches/9NYdX76Ga)
 - Shane -- [ims03-shane](https://editor.p5js.org/Xueyu333/sketches/myjyAJ-Fb)
