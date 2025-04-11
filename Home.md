@@ -14,7 +14,7 @@ Welcome to the IM-Screens-2025-03-itp wiki!
 - Maelyn -- [ims03-Maelyn](https://editor.p5js.org/Maelyn/sketches/Rz8EdTg1t)
 - Luna -- [ims03-luna](https://editor.p5js.org/Zichen_Feng/sketches/9NYdX76Ga)
 - Shane -- [ims03-shane](https://editor.p5js.org/Xueyu333/sketches/myjyAJ-Fb)
-- Taigen -- [ims03-Taigen](https://editor.p5js.org/Taigen2457/sketches/I8e9MuZ5Q)
+- Taigen -- [ims03-Taigen](https://editor.p5js.org/Taigen2457/full/I8e9MuZ5Q)
 - Omi -- [ims03-omi](https://editor.p5js.org/omi99/sketches/ohwy2A1tC)
 - Paul -- [ims03-paul](https://editor.p5js.org/paul-paul/sketches/6KWvgOZ07)
 - Olivia -- [ims03-olivia](https://editor.p5js.org/oliviaemlee/sketches/K1NWg49SL)
