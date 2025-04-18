@@ -1,4 +1,4 @@
-week4: project description
+project description
 
 I want to create a surveillance camera that detects faces and slowly starts to zoom in on them. I want it to be able to detect multiple faces.
 
