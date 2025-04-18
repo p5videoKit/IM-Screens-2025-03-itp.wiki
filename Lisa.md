@@ -38,5 +38,5 @@ I spotted it on the first-floor Nature of Code poster — and it’s been stuck 
   <img src="https://github.com/Lisa-HuangZijin/ims-2025-Lisa/blob/main/photoUsed/IMG_3676.jpg" alt="digital life shown in the Nature of Code poster" width="350">
   <img src="https://github.com/Lisa-HuangZijin/ims-2025-Lisa/blob/main/photoUsed/IMG_3677.jpg" alt="another photo of digital life shown in the Nature of Code poster" width="350">
 </div>  
-I may develop the one myself, but follow the same visual style.
+I may develop the one myself, but follow the same visual style(the color).
 
