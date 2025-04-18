@@ -9,7 +9,7 @@ Welcome to the IM-Screens-2025-03-itp wiki!
 - Fabri -- [Guccione Browser](https://github.com/FabriGu/guccione-browser-search) [Site on Server](https://guccione-browser-xc35f.ondigitalocean.app/)
 - Prisha -- [GirlTime Documentation](https://prishajain.notion.site/GirlTime-1cf23707d9ef80eb8effd3da59443b99) , [GirlTime Repo](https://github.com/olivia-em/GirlTime)
 - Ting -- [Title of homework](Link to sketch ims04-nickname)
-- Lisa -- [Title of homework](Link to sketch ims04-nickname)
+- Lisa -- [ima04-lisa](https://github.com/p5videoKit/IM-Screens-2025-03-itp/wiki/Lisa)
 - Maelyn -- [ims04-Maelyn](https://www.notion.so/No-one-is-a-longly-planet-1d9b5e30665b808f807ff6d0f6067ba6?pvs=4), [current repo](https://github.com/Maelynnnn/IMA-non-courses-tries/tree/main/cube-example)
 - Luna -- [Title of homework](Link to sketch ims04-nickname)
 - Shane -- [Title of homework](Link to sketch ims04-nickname)
@@ -18,7 +18,7 @@ Welcome to the IM-Screens-2025-03-itp wiki!
 - Paul -- [imso04-paul](https://github.com/p5videoKit/IM-Screens-2025-03-itp/wiki/Paul)
 - Olivia -- [GirlTime](https://olivia-em.github.io/GirlTime/),[code](https://github.com/olivia-em/GirlTime/blob/main/collage.js)
 - Vedang -- [ims04-vedang](https://editor.p5js.org/vl1201/sketches/rYQBCSGcI)
-- Kalinda -- [ims04-kalinda](https://editor.p5js.org/glitchcowboi/sketches/t3bIxu2ai);[final idea?](https://glitchcowboi.github.io/ims-2025-kp/spring_break_01%20copy/)
+- Kalinda -- [ims04-kalinda](https://editor.p5js.org/glitchcowboi/sketches/t3bIxu2ai)
 - Arya -- [Title of homework](Link to sketch ims04-nickname)
 - Meiyi -- [Title of homework](Link to sketch ims04-nickname)
 
