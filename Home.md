@@ -20,7 +20,7 @@ Welcome to the IM-Screens-2025-03-itp wiki!
 - Vedang -- [ims04-vedang](https://editor.p5js.org/vl1201/sketches/rYQBCSGcI)
 - Kalinda -- [ims04-kalinda](https://editor.p5js.org/glitchcowboi/sketches/t3bIxu2ai);[maybe final?](https://glitchcowboi.github.io/ims-2025-kp/spring_break_01%20copy/)
 - Arya -- https://www.notion.so/Final-Project-Proposal-1d99f5c3ce8b804b8c90e8f76a537bdb?pvs=4
-- Meiyi -- [Title of homework](Link to sketch ims04-nickname)
+- Meiyi -- [ims04-meiyi](https://editor.p5js.org/meiyi2000/sketches/Tj6A31DhK)
 
 ## Week 03 Homework
 
@@ -43,7 +43,7 @@ Welcome to the IM-Screens-2025-03-itp wiki!
 - Vedang -- [ims03-vedang](https://editor.p5js.org/vl1201/sketches/FvXtzeU6v)
 - Kalinda -- [ims-2025-kp-01](https://editor.p5js.org/glitchcowboi/sketches/iMYCdNNjv)
 - Arya -- [Title of homework](Link to sketch ims03-nickname)
-- Meiyi -- [Title of homework](Link to sketch ims03-nickname)
+- Meiyi -- [ims03-meiyi](Link to sketch ims03-nickname)
 
 ## Week 02 Homework
 
@@ -65,6 +65,7 @@ Welcome to the IM-Screens-2025-03-itp wiki!
 - Olivia -- [ims02-olivia](https://editor.p5js.org/oliviaemlee/sketches/DFjH5EV8I) , [portals](https://editor.p5js.org/oliviaemlee/sketches/CDwTbFgAL)
 - Vedang -- [Title of homework](Link to sketch ims02-nickname)
 - Kalinda -- [[ims-2025-kp](https://glitchcowboi.github.io/ims-2025-kp/spring_break_01%20copy/)
+- Meiyi -- [ims02-meiyi](https://editor.p5js.org/meiyi2000/sketches/DHHsKceDa)
 
 ## Week 01 Homework
 
@@ -87,5 +88,6 @@ Welcome to the IM-Screens-2025-03-itp wiki!
 - Olivia -- [ims01-olivia](https://editor.p5js.org/oliviaemlee/sketches/CDwTbFgAL)
 - Vedang -- [Test](https://editor.p5js.org/vl1201/sketches/WFTx82wmE)
 - Kalinda -- [ims-2025-kp](https://editor.p5js.org/glitchcowboi/sketches/3RZq1XgYL)
+- Meiyi -- [ims01-meiyi](https://editor.p5js.org/meiyi2000/sketches/U-YGVtbS6)
 
 ## [Use Markdown formatting](https://docs.github.com/en/get-started/writing-on-github/getting-started-with-writing-and-formatting-on-github/basic-writing-and-formatting-syntax#links)
