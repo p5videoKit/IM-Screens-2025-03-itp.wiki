@@ -7,7 +7,7 @@ Welcome to the IM-Screens-2025-03-itp wiki!
 **Week 04 Homework Links**
 
 - Fabri -- [Guccione Browser](https://github.com/FabriGu/guccione-browser-search) [Site on Server](https://guccione-browser-xc35f.ondigitalocean.app/)
-- Prisha -- [GirlTime Documentation](https://prishajain.notion.site/GirlTime-1cf23707d9ef80eb8effd3da59443b99) , [GirlTime](https://github.com/olivia-em/GirlTime)
+- Prisha -- [GirlTime Documentation](https://prishajain.notion.site/GirlTime-1cf23707d9ef80eb8effd3da59443b99) , [GirlTime Repo](https://github.com/olivia-em/GirlTime)
 - Ting -- [Title of homework](Link to sketch ims04-nickname)
 - Lisa -- [Title of homework](Link to sketch ims04-nickname)
 - Maelyn -- [Title of homework](Link to sketch ims04-nickname)
