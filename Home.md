@@ -18,7 +18,7 @@ Welcome to the IM-Screens-2025-03-itp wiki!
 - Paul -- [Title of homework](Link to sketch ims04-nickname)
 - Olivia -- [GirlTime](https://olivia-em.github.io/GirlTime/),[code](https://github.com/olivia-em/GirlTime/blob/main/collage.js)
 - Vedang -- [ims04-vedang](https://editor.p5js.org/vl1201/sketches/rYQBCSGcI)
-- Kalinda -- [Title of homework](Link to sketch ims04-nickname)
+- Kalinda -- [ims04-kalinda](https://editor.p5js.org/glitchcowboi/sketches/t3bIxu2ai)
 - Arya -- [Title of homework](Link to sketch ims04-nickname)
 - Meiyi -- [Title of homework](Link to sketch ims04-nickname)
 
