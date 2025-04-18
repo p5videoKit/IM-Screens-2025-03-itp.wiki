@@ -13,7 +13,7 @@ For assignment1, I mainly explore creating 3D object using p5js, and try to “r
 - first time run terminal inside Visual studio code!
 
 [assignment2] (https://editor.p5js.org/Lisa-HuangZijin/sketches/J3SNMDiYw)  
-For assignment2, I tweaked my earlier sketch based on spring force (from [**The Nature of Code**] (https://wp.nyu.edu/lisa_huang/category/nature-of-code/)) to make it responsive — it now adjusts to the window size and can go fullscreen.
+For assignment2, I tweaked my earlier sketch based on spring force (from [**The Nature of Code**] (https://wp.nyu.edu/lisa_huang/category/nature-of-code/) to make it responsive — it now adjusts to the window size and can go fullscreen.
 
 ### Week3 ###
 - learned about local storage, which could be very useful for supporting lightweight collaboration features—like saving each person’s input and combining them later to create a shared experience, or creating personalized interactive experiences that remember the viewer’s actions over time.
