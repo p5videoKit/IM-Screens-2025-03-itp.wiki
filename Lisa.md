@@ -26,3 +26,15 @@ For assignment2, I tweaked my earlier sketch based on spring force (from [**The 
 [assignment3](https://editor.p5js.org/Lisa-HuangZijin/sketches/qDR5P7AK1)  
 [small documentation](https://www.notion.so/ims03-url-for-sketch-1d244b9cec2880ae8e57d594de0eebbe)  
 For assignment3, I used the example code provided by the professor to let the users be able to edit the color of the butterfly using URL.
+
+---
+
+### Week 4 Final Proposal ###
+##### Brief #####
+I plan to develop a digital lifeform on a p5.js canvas. The goal is to let users interact with it using gestures, making the interaction feel more intuitive and alive.  
+##### Inspiration #####
+I spotted it on the first-floor Nature of Code poster — and it’s been stuck in my mind ever since.  
+![digital life shown in the Nature of Code poster](https://github.com/Lisa-HuangZijin/ims-2025-Lisa/blob/main/photoUsed/IMG_3676.jpg)
+![another photo of the same digital life in the Nature of Code poster](https://github.com/Lisa-HuangZijin/ims-2025-Lisa/blob/main/photoUsed/IMG_3677.jpg)  
+I may develop the one myself, but follow the same visual style.
+
