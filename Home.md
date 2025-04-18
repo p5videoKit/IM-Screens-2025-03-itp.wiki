@@ -18,7 +18,7 @@ Welcome to the IM-Screens-2025-03-itp wiki!
 - Paul -- [imso04-paul](https://github.com/p5videoKit/IM-Screens-2025-03-itp/wiki/Paul)
 - Olivia -- [GirlTime](https://olivia-em.github.io/GirlTime/),[code](https://github.com/olivia-em/GirlTime/blob/main/collage.js)
 - Vedang -- [ims04-vedang](https://editor.p5js.org/vl1201/sketches/rYQBCSGcI)
-- Kalinda -- [ims04-kalinda](https://editor.p5js.org/glitchcowboi/sketches/t3bIxu2ai)
+- Kalinda -- [ims04-kalinda](https://editor.p5js.org/glitchcowboi/sketches/t3bIxu2ai);[final idea?](https://glitchcowboi.github.io/ims-2025-kp/spring_break_01%20copy/)
 - Arya -- [Title of homework](Link to sketch ims04-nickname)
 - Meiyi -- [Title of homework](Link to sketch ims04-nickname)
 
