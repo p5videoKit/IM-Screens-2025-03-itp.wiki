@@ -2,7 +2,7 @@ Welcome to the IM-Screens-2025-03-itp wiki!
 
 ## Week 05 Homework
 
-- [details](https://github.com/p5videoKit/IM-Screens-2025-03-itp/blob/main/weeks/05_video.md#homework-week05)
+- [details](https://github.com/p5videoKit/IM-Screens-2025-03-itp/blob/main/weeks/05_proposal.md#homework-week05)
 
 **Week 05 Homework Links**
 
