@@ -6,7 +6,7 @@ Welcome to the IM-Screens-2025-03-itp wiki!
 
 **Week 04 Homework Links**
 
-- Fabri -- [Title of homework](Link to sketch ims04-nickname)
+- Fabri -- [Guccione Browser](https://github.com/FabriGu/guccione-browser-search)
 - Prisha -- [Title of homework](Link to sketch ims04-nickname)
 - Ting -- [Title of homework](Link to sketch ims04-nickname)
 - Lisa -- [Title of homework](Link to sketch ims04-nickname)
