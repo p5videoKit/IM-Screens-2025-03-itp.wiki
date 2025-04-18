@@ -1,6 +1,6 @@
 ## Lisa's [class repo](https://github.com/Lisa-HuangZijin/ims-2025-Lisa);-D ##
 
-### Week1 ###
+### Week 1 ###
 - created a github repo for the class
 - first time to use the wiki page
   - learned some basic formatting written in Markdown
@@ -10,7 +10,7 @@ For assignment1, I mainly explore creating 3D object using p5js, and try to “r
 
 ---
 
-### Week2 ###
+### Week 2 ###
 - used p5 mirror to have a local copy of all my p5 sketches (though met the problem that it failed to download my sketch named in Chinese ;-))
 - first time run terminal inside Visual studio code!
 
@@ -19,7 +19,7 @@ For assignment2, I tweaked my earlier sketch based on spring force (from [**The 
 
 ---
 
-### Week3 ###
+### Week 3 ###
 - learned about local storage, which could be very useful for supporting lightweight collaboration features—like saving each person’s input and combining them later to create a shared experience, or creating personalized interactive experiences that remember the viewer’s actions over time.
 - learned how to make change on canvas using URL
 
