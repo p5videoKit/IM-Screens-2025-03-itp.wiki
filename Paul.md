@@ -8,7 +8,7 @@ I want to create a surveillance camera that detects faces and slowly starts to z
 
 Plan:
 
-Use ml.p5 or other tracking library to get face tracking
+Use ml5.js or other tracking library to get face tracking
 Figure out how to get digital video manipulation so we "zoom" in on subjects
 Create an interface that briefly snaps surveillance style photos/shows mutliple faces at once so it isn't just used by one person
 
