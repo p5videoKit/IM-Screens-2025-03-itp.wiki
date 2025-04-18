@@ -13,7 +13,7 @@ Welcome to the IM-Screens-2025-03-itp wiki!
 - Maelyn -- [ims04-Maelyn](https://www.notion.so/No-one-is-a-longly-planet-1d9b5e30665b808f807ff6d0f6067ba6?pvs=4), [current repo](https://github.com/Maelynnnn/IMA-non-courses-tries/tree/main/cube-example)
 - Luna -- [Title of homework](Link to sketch ims04-nickname)
 - Shane -- [Title of homework](Link to sketch ims04-nickname)
-- Taigen -- [Title of homework](Link to sketch ims04-nickname)
+- Taigen -- [ims04-Taigen](https://slash-emu-5ca.notion.site/Final-project-proposal-1d9154fb8e57805cb8f7cad998b6ea34?pvs=4)
 - Omi -- [Title of homework](Link to sketch ims04-nickname)
 - Paul -- [imso04-paul](https://github.com/p5videoKit/IM-Screens-2025-03-itp/wiki/Paul)
 - Olivia -- [GirlTime](https://olivia-em.github.io/GirlTime/),[code](https://github.com/olivia-em/GirlTime/blob/main/collage.js)
