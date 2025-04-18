@@ -24,5 +24,5 @@ For assignment2, I tweaked my earlier sketch based on spring force (from [**The 
 - learned how to make change on canvas using URL
 
 [assignment3](https://editor.p5js.org/Lisa-HuangZijin/sketches/qDR5P7AK1)  
-[small documentation]([https://www.notion.so/ims03-url-for-sketch-1d244b9cec2880ae8e57d594de0eebbe](https://www.notion.so/ims03-url-for-sketch-1d244b9cec2880ae8e57d594de0eebbe?pvs=21))  
+[small documentation](https://www.notion.so/ims03-url-for-sketch-1d244b9cec2880ae8e57d594de0eebbe)  
 For assignment3, I used the example code provided by the professor to let the users be able to edit the color of the butterfly using URL.
