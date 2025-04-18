@@ -19,7 +19,7 @@ Welcome to the IM-Screens-2025-03-itp wiki!
 - Olivia -- [GirlTime](https://olivia-em.github.io/GirlTime/),[code](https://github.com/olivia-em/GirlTime/blob/main/collage.js)
 - Vedang -- [ims04-vedang](https://editor.p5js.org/vl1201/sketches/rYQBCSGcI)
 - Kalinda -- [ims04-kalinda](https://editor.p5js.org/glitchcowboi/sketches/t3bIxu2ai)
-- Arya -- [Title of homework](Link to sketch ims04-nickname)
+- Arya -- https://www.notion.so/Final-Project-Proposal-1d99f5c3ce8b804b8c90e8f76a537bdb?pvs=4
 - Meiyi -- [Title of homework](Link to sketch ims04-nickname)
 
 ## Week 03 Homework
