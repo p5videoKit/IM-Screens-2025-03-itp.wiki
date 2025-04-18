@@ -30,9 +30,9 @@ For assignment3, I used the example code provided by the professor to let the us
 ---
 
 ### Week 4 Final Proposal ###
-##### Brief #####
+#### Brief ####
 I plan to develop a digital lifeform on a p5.js canvas. The goal is to let users interact with it using gestures, making the interaction feel more intuitive and alive.  
-##### Inspiration #####
+#### Inspiration ####
 I spotted it on the first-floor Nature of Code poster — and it’s been stuck in my mind ever since.  
 <div style="display: flex; gap: 10px;">
   <img src="https://github.com/Lisa-HuangZijin/ims-2025-Lisa/blob/main/photoUsed/IMG_3676.jpg" alt="digital life shown in the Nature of Code poster" width="350">
