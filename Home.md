@@ -10,7 +10,7 @@ Welcome to the IM-Screens-2025-03-itp wiki!
 - Prisha -- [GirlTime Documentation](https://prishajain.notion.site/GirlTime-1cf23707d9ef80eb8effd3da59443b99) , [GirlTime Repo](https://github.com/olivia-em/GirlTime)
 - Ting -- [Title of homework](Link to sketch ims04-nickname)
 - Lisa -- [Title of homework](Link to sketch ims04-nickname)
-- Maelyn -- [Title of homework](Link to sketch ims04-nickname)
+- Maelyn -- [ims04-Maelyn](https://www.notion.so/No-one-is-a-longly-planet-1d9b5e30665b808f807ff6d0f6067ba6?pvs=4)
 - Luna -- [Title of homework](Link to sketch ims04-nickname)
 - Shane -- [Title of homework](Link to sketch ims04-nickname)
 - Taigen -- [Title of homework](Link to sketch ims04-nickname)
