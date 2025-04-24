@@ -5,6 +5,7 @@
 
 
 04/24/25
+
 Some things I've worked on this week: 
 
 * all video content is the correct aspect ratio for seamless display
