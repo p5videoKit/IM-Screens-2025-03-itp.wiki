@@ -10,7 +10,7 @@ Welcome to the IM-Screens-2025-03-itp wiki!
 - Prisha -- [Title of homework](Link to sketch ims05-nickname)
 - Ting -- [Title of homework](Link to sketch ims05-nickname)
 - Lisa -- [Title of homework](Link to sketch ims05-nickname)
-- Maelyn -- [Title of homework](Link to sketch ims05-nickname)
+- Maelyn -- [ims-05-Maelyn](https://github.com/p5videoKit/IM-Screens-2025-03-itp/wiki/Maelyn)
 - Luna -- [ims-05-luna](https://github.com/LunaFeng922/ims-2025-Luna/wiki/ims%E2%80%90W5%E2%80%90progress_for_final)
 - Shane -- [Title of homework](Link to sketch ims05-nickname)
 - Taigen -- [Title of homework](Link to sketch ims05-nickname)
