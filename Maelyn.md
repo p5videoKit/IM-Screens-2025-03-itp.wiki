@@ -24,3 +24,12 @@ Week 4
 * final project proposal
 
 My project proposes an innovative web-based platform for conducting continuous, participatory chain interviews, visualized through dynamic and immersive 3D social networks. Participants will start from one individual and sequentially invite others, creating an evolving map of interconnected stories and relationships. Planning to utilize modern web technologies, including React.js, Three.js, Node.js, the platform offers a unique blend of narrative exploration and social interaction.
+
+Week 5
+https://github.com/Maelynnnn/ims-2025-Maelyn/tree/main/cube-example
+* Goal:
+My main objective this week was to enable data storage on the website—to store information left by previous users.
+* Problem:
+After researching online, I decided to use Node.js and npm to create a database. However, I wasn’t able to get it running successfully in my terminal. I then attempted to set up Tailwind CSS, but unfortunately, that also failed to work as expected.
+* Progress:
+Despite the technical issues, I continued conducting interviews and worked further on refining the visual elements of the website.
