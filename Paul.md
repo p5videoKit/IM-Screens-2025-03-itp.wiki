@@ -1,5 +1,17 @@
 [paul's repo](https://github.com/paul-hanna/-ims-2025-paul)
 
+4/25 Update
+
+I tried playing around with the face tracking part of ML5.js. Not super successful this week, so all I currently have is this video filter. Kind of eerie right now. Going to keep working on the tracking bit as it's the most important. Wondering if I should keep trying to track face or maybe just do figures/people in general.
+
+Question: anyone with a good tracking suggestion?
+
+
+
+
+
+
+------
 project description
 
 panopticon, kinda
