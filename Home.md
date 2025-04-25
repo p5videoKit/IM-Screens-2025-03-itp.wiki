@@ -13,7 +13,7 @@ Welcome to the IM-Screens-2025-03-itp wiki!
 - Maelyn -- [ims-05-Maelyn](https://github.com/p5videoKit/IM-Screens-2025-03-itp/wiki/Maelyn)
 - Luna -- [ims-05-luna](https://github.com/LunaFeng922/ims-2025-Luna/wiki/ims%E2%80%90W5%E2%80%90progress_for_final)
 - Shane -- [Title of homework](Link to sketch ims05-nickname)
-- Taigen -- [Title of homework](Link to sketch ims05-nickname)
+- Taigen -- [ims-05-Taigen](https://www.notion.so/Final-project-proposal-1d9154fb8e57805cb8f7cad998b6ea34)
 - Omi -- [Title of homework](Link to sketch ims05-nickname)
 - Paul -- [wt: panopticon](https://paul.tube/-ims-2025-paul/imsFinalProject/)
 - Olivia -- [GirlTime](https://olivia-em.github.io/GirlTime/) ; [Repo](https://github.com/olivia-em/GirlTime)
