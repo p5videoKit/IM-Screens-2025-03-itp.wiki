@@ -15,7 +15,7 @@ Welcome to the IM-Screens-2025-03-itp wiki!
 - Shane -- [Title of homework](Link to sketch ims05-nickname)
 - Taigen -- [Title of homework](Link to sketch ims05-nickname)
 - Omi -- [Title of homework](Link to sketch ims05-nickname)
-- Paul -- [Title of homework](Link to sketch ims05-nickname)
+- Paul -- [wt: panopticon](https://paul.tube/-ims-2025-paul/imsFinalProject/)
 - Olivia -- [GirlTime](https://olivia-em.github.io/GirlTime/) ; [Repo](https://github.com/olivia-em/GirlTime)
 - Vedang -- [Title of homework](Link to sketch ims05-nickname)
 - Kalinda -- [Title of homework](Link to sketch ims05-nickname)
