@@ -1,4 +1,4 @@
-##Concept: Time-lapse Group Photo Collage / Stacking People Over Time
+## Concept: Time-lapse Group Photo Collage / Stacking People Over Time
 
 ——A time-lapse group photo created by layering body snapshots of passersby over time.
 
