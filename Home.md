@@ -19,7 +19,7 @@ Welcome to the IM-Screens-2025-03-itp wiki!
 - Olivia -- [girl time](https://olivia-em.github.io/GirlTime/)
 - Vedang -- [ims-06-Vedang](https://vedanglambe.github.io/multiscreenfinal2/)
 - Kalinda -- [Spring](https://editor.p5js.org/glitchcowboi/sketches/MLACY0cOD) [Old](https://editor.p5js.org/glitchcowboi/sketches/TTweDaHWO)
-- Arya -- [Title of homework](Link to sketch ims06-nickname)
+- Arya -- [The space between us](https://thespacebetweenus-.glitch.me)
 - Meiyi -- [ims-06-Meiyi]https://editor.p5js.org/meiyi2000/sketches/_WgNXN5bg
 
 ## Week 05 Homework
