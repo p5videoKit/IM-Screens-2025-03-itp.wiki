@@ -10,7 +10,7 @@ Welcome to the IM-Screens-2025-03-itp wiki!
 - Prisha -- [Title of homework](Link to sketch ims06-nickname)
 - Ting -- [Title of homework](Link to sketch ims06-nickname)
 - Lisa -- [Title of homework](Link to sketch ims06-nickname)
-- Maelyn -- [Title of homework](Link to sketch ims06-nickname)
+- Maelyn -- [ims-06-Maelyn](https://nooneisalonglyplanet.web.app/)
 - Luna -- [ims-06-luna](https://editor.p5js.org/Zichen_Feng/sketches/WJLNTMs3F)
 - Shane -- [Title of homework](Link to sketch ims06-nickname)
 - Taigen -- [Title of homework](Link to sketch ims06-nickname)
