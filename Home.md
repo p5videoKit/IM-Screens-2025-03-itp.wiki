@@ -20,7 +20,7 @@ Welcome to the IM-Screens-2025-03-itp wiki!
 - Vedang -- [ims-06-Vedang](https://vedanglambe.github.io/multiscreenfinal2/)
 - Kalinda -- [Spring](https://editor.p5js.org/glitchcowboi/sketches/MLACY0cOD) [Old](https://editor.p5js.org/glitchcowboi/sketches/TTweDaHWO)
 - Arya -- [Pick and paint](https://editor.p5js.org/aryabansal/full/AX_MBVrRt)
-- Meiyi -- [ims-06-Meiyi]https://editor.p5js.org/meiyi2000/sketches/_WgNXN5bg
+- Meiyi -- [ims-06-Meiyi](https://editor.p5js.org/meiyi2000/sketches/_WgNXN5bg)
 
 ## Week 05 Homework
 
