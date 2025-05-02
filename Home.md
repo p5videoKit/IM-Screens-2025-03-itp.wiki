@@ -12,7 +12,7 @@ Welcome to the IM-Screens-2025-03-itp wiki!
 - Lisa -- [Title of homework](Link to sketch ims06-nickname)
 - Maelyn -- [ims-06-Maelyn](https://nooneisalonglyplanet.web.app/)
 - Luna -- [ims-06-luna](https://editor.p5js.org/Zichen_Feng/sketches/WJLNTMs3F)
-- Shane -- [Title of homework](Link to sketch ims06-nickname)
+- Shane -- [ims-06-shane](https://xueyu333.github.io/ims-2025-shane/Photo_Collage/)
 - Taigen -- [Title of homework](Link to sketch ims06-nickname)
 - Omi -- [Title of homework](Link to sketch ims06-nickname)
 - Paul -- [Title of homework](Link to sketch ims06-nickname)
