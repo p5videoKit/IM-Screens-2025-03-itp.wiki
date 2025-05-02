@@ -18,7 +18,7 @@ Welcome to the IM-Screens-2025-03-itp wiki!
 - Paul -- [Title of homework](Link to sketch ims06-nickname)
 - Olivia -- [Title of homework](Link to sketch ims06-nickname)
 - Vedang -- [ims-06-Vedang](https://vedanglambe.github.io/multiscreenfinal2/)
-- Kalinda -- [Spring](https://editor.p5js.org/glitchcowboi/sketches/MLACY0cOD) [Old] (https://editor.p5js.org/glitchcowboi/sketches/TTweDaHWO)
+- Kalinda -- [Spring](https://editor.p5js.org/glitchcowboi/sketches/MLACY0cOD) [Old](https://editor.p5js.org/glitchcowboi/sketches/TTweDaHWO)
 - Arya -- [Title of homework](Link to sketch ims06-nickname)
 - Meiyi -- [Title of homework](Link to sketch ims06-nickname)
 
