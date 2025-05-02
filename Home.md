@@ -6,7 +6,7 @@ Welcome to the IM-Screens-2025-03-itp wiki!
 
 **Week 06 Homework Links**
 
-- Fabri -- [Title of homework](Link to sketch ims06-nickname)
+- Fabri -- [FINAL PROJECT DOCUMENTATION](https://olivine-moat-456.notion.site/Guccione-Browser-Image-Search-1e72e7baf50d80239c09d60283728714)
 - Prisha -- [Title of homework](Link to sketch ims06-nickname)
 - Ting -- [ims-06-ting](https://editor.p5js.org/Tinggg/sketches/qqxXdnCim)
 - Lisa -- [Title of homework](Link to sketch ims06-nickname)
