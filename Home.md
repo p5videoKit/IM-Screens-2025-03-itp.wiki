@@ -11,7 +11,7 @@ Welcome to the IM-Screens-2025-03-itp wiki!
 - Ting -- [Title of homework](Link to sketch ims06-nickname)
 - Lisa -- [Title of homework](Link to sketch ims06-nickname)
 - Maelyn -- [Title of homework](Link to sketch ims06-nickname)
-- Luna --[How's the weather today](https://lunafeng922.github.io/ims-2025-Luna/ims-final-luna/index.html)
+- Luna -- [How's the weather today](https://lunafeng922.github.io/ims-2025-Luna/ims-final-luna/index.html)
 - Shane -- [Title of homework](Link to sketch ims06-nickname)
 - Taigen -- [Title of homework](Link to sketch ims06-nickname)
 - Omi -- [Title of homework](Link to sketch ims06-nickname)
