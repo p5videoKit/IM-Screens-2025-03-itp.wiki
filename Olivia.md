@@ -13,3 +13,9 @@ Some things I've worked on this week:
 * I've combined chord playing logic with my interview and video players
 * I got a variable-dependent shader working as a filter on a 2D graphics layer, so now we can use sensor data to manipulate overall visuals
 * lots of fabrication also
+
+-----------------------------------------
+
+05/02/25
+
+Final Project: [Girl Time](https://prishajain.notion.site/girltime?pvs=4)
