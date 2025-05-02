@@ -5,6 +5,8 @@ This is a project about surveillance.
 
 The camera identifies faces and immediately zooms in on them. After a few seconds, it snaps a screenshot of the face and stores it. It's meant to look like a security camera, to catch people off guard and amplify the fact that they're being watched.
 
+I used ChatGPT for some bug fixing (particularly with facemesh. I had a couple of hiccups with it.
+
 -----
 [paul's repo](https://github.com/paul-hanna/-ims-2025-paul)
 
