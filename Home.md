@@ -1,5 +1,27 @@
 Welcome to the IM-Screens-2025-03-itp wiki!
 
+## Week 06 Homework
+
+- [details](https://github.com/p5videoKit/IM-Screens-2025-03-itp/blob/main/weeks/06_review.md#homework-week06)
+
+**Week 06 Homework Links**
+
+- Fabri -- [Title of homework](Link to sketch ims06-nickname)
+- Prisha -- [Title of homework](Link to sketch ims06-nickname)
+- Ting -- [Title of homework](Link to sketch ims06-nickname)
+- Lisa -- [Title of homework](Link to sketch ims06-nickname)
+- Maelyn -- [Title of homework](Link to sketch ims06-nickname)
+- Luna -- [Title of homework](Link to sketch ims06-nickname)
+- Shane -- [Title of homework](Link to sketch ims06-nickname)
+- Taigen -- [Title of homework](Link to sketch ims06-nickname)
+- Omi -- [Title of homework](Link to sketch ims06-nickname)
+- Paul -- [Title of homework](Link to sketch ims06-nickname)
+- Olivia -- [Title of homework](Link to sketch ims06-nickname)
+- Vedang -- [Title of homework](Link to sketch ims06-nickname)
+- Kalinda -- [Title of homework](Link to sketch ims06-nickname)
+- Arya -- [Title of homework](Link to sketch ims06-nickname)
+- Meiyi -- [Title of homework](Link to sketch ims06-nickname)
+
 ## Week 05 Homework
 
 - [details](https://github.com/p5videoKit/IM-Screens-2025-03-itp/blob/main/weeks/05_proposal.md#homework-week05)
