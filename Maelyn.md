@@ -35,11 +35,19 @@ After researching online, I decided to use Node.js and npm to create a database.
 Despite the technical issues, I continued conducting interviews and worked further on refining the visual elements of the website.
 
 Week 6
+
 https://nooneisalonglyplanet.web.app/
+
 My project is titled No One Is a Lonely Planet. Each person can upload a "planet" that represents themselves into a shared universe and connect it with others' planets, gradually forming a true cosmos.
+
 As a work of public narrative, this project allows people to explore how human society is constructed through relationships. On a broader level, it reflects how the universe itself is shaped by mutual interactions.
+
 *Progress this week*
+
 I successfully built a Firebase database and deployed my project to the public web, enabling anyone to access the site and create their own cubes.
+
 I also implemented delete and connect functionalities. Now, users can connect not just to a single planet, but to any others they feel a connection with—expanding the complexity of the universe.
+
 The delete feature is tied to user identity: each planet records the creator's UID upon creation, and only the user who owns that UID has the authority to delete it.
+
 I’m excited to see this project take shape the way I envisioned. You're warmly invited to contribute to this growing universe.
