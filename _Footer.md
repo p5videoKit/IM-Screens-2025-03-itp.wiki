@@ -6,7 +6,7 @@ It's like a big group photo that slowly builds up over time. Using body segmenta
 People who pass by later can see who was there before and can also join in, becoming part of this “group photo.”
 
 **Interaction Flow：**
--When a person is detected, start capturing an image every 3 seconds.
+-When a person is detected, start capturing an image every 3 seconds. 
 -Drop snapshots from the top of the canvas, each accompanied by a line of text that disappears after 5 seconds. The image continues to fall until it lands on the ground. 
 -Use the index finger to disturb the positions of the images. Pinching with the thumb and index finger to grab an image and throw it upward. If the image hits the top edge of the canvas, it will be removed, helping to prevent memory overload by removing excess photos.
 -If the canvas has accumulated 95% of its image capacity, the oldest images will automatically be removed in the order they were created—removing half of the total number of images.
