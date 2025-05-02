@@ -1,3 +1,3 @@
-## Concept: In this generative typography experiment built with p5.js, I created a multi-effect animation where users can type their name and see it come alive in a dynamic, particle-based canvas. With every click or keystroke, the font morphs into a new form of expression.
+Concept: In this generative typography experiment built with p5.js, I created a multi-effect animation where users can type their name and see it come alive in a dynamic, particle-based canvas. With every click or keystroke, the font morphs into a new form of expression.
 ## How to work？
 Enter your name/text. Move your mouse. Tap space to switch effects. Click to trigger morphs. Then hit **Download** to save your favorite frame.
