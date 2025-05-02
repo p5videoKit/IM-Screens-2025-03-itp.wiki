@@ -7,7 +7,7 @@ Welcome to the IM-Screens-2025-03-itp wiki!
 **Week 06 Homework Links**
 
 - Fabri -- [ims-06-fg](https://olivine-moat-456.notion.site/Guccione-Browser-Image-Search-1e72e7baf50d80239c09d60283728714)
-- Prisha -- [Title of homework](Link to sketch ims06-nickname)
+- Prisha -- [ims-06-prisha](https://github.com/olivia-em/GirlTime)
 - Ting -- [ims-06-ting](https://editor.p5js.org/Tinggg/sketches/qqxXdnCim)
 - Lisa -- [Title of homework](Link to sketch ims06-nickname)
 - Maelyn -- [ims-06-Maelyn](https://nooneisalonglyplanet.web.app/)
