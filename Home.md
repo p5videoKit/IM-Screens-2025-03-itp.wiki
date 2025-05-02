@@ -9,7 +9,7 @@ Welcome to the IM-Screens-2025-03-itp wiki!
 - Fabri -- [ims-06-fg](https://olivine-moat-456.notion.site/Guccione-Browser-Image-Search-1e72e7baf50d80239c09d60283728714)
 - Prisha -- [ims-06-prisha](https://github.com/olivia-em/GirlTime)
 - Ting -- [ims-06-ting](https://editor.p5js.org/Tinggg/sketches/qqxXdnCim)
-- Lisa -- [ims-06-lisa](https://editor.p5js.org/Lisa-HuangZijin/sketches/up6-jfkME)
+- Lisa -- [ims-06-lisa](https://www.notion.so/Final-Project-1d944b9cec2880fca4aaf67e1ef6c425)
 - Maelyn -- [ims-06-Maelyn](https://nooneisalonglyplanet.web.app/)
 - Luna -- [ims-06-luna](https://editor.p5js.org/Zichen_Feng/sketches/WJLNTMs3F)
 - Shane -- [ims-06-shane](https://xueyu333.github.io/ims-2025-shane/Photo_Collage/)
