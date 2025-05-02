@@ -14,7 +14,7 @@ Welcome to the IM-Screens-2025-03-itp wiki!
 - Luna -- [ims-06-luna](https://editor.p5js.org/Zichen_Feng/sketches/WJLNTMs3F)
 - Shane -- [ims-06-shane](https://xueyu333.github.io/ims-2025-shane/Photo_Collage/)
 - Taigen -- [Title of homework](Link to sketch ims06-nickname)
-- Omi -- [Title of homework](Link to sketch ims06-nickname)
+- Omi -- [ims-06-omi](https://coral-feverfew-6ba.notion.site/Transience-1e73c51e8cc780ae8244cde1f07d01aa?pvs=4)
 - Paul -- [Title of homework](Link to sketch ims06-nickname)
 - Olivia -- [Title of homework](Link to sketch ims06-nickname)
 - Vedang -- [ims-06-Vedang](https://vedanglambe.github.io/multiscreenfinal2/)
