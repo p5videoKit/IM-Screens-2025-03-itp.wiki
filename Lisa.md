@@ -53,6 +53,15 @@ I use ml5.handPose to detect the hands and keypoints the hands have.
 I try to define the hand gesture through two ways-one is to use code to do, one is to use teachable machine to train the model to classify my hand gestures.  
 Now it can only classify the open hand and the fist. But I believe that in the future I can use code to define more gestures.  
 To see the developing process and more about how I explore the hand gestures, here is the [documentation](https://www.notion.so/Final-Project-1d944b9cec2880fca4aaf67e1ef6c425)  
+
+<div style="display: flex; gap: 10px;">
+  <img src="https://github.com/Lisa-HuangZijin/ims-2025-Lisa/blob/main/photoUsed/Screenshot%202025-05-03%20at%2001.56.00.png" alt="showing me show open hand to let the creature follow" width="350">
+  <img src="https://github.com/Lisa-HuangZijin/ims-2025-Lisa/blob/main/photoUsed/Screenshot%202025-05-03%20at%2001.56.12.png" alt="me showing a fist" width="350">
+</div>  
+<div style="display: flex; gap: 10px;">
+  <img src="https://github.com/Lisa-HuangZijin/ims-2025-Lisa/blob/main/photoUsed/Screenshot%202025-05-02%20at%2009.37.59.png" alt="a screenshot" width="350">
+  <img src="https://github.com/Lisa-HuangZijin/ims-2025-Lisa/blob/main/photoUsed/Screenshot%202025-05-03%20at%2001.56.54.png" alt="another screenshot showing the creature's side view" width="350">
+</div>  
   
 
 
